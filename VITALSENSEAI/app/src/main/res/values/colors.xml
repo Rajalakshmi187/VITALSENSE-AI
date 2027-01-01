@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_teal">#FF006B66</color>
+    <color name="brand_teal_dark">#FF066569</color>
+    <color name="brand_aqua">#FF4FD8CE</color>
+    <color name="surface_light">#FFF4F8F8</color>
+    <color name="surface_dark">#FF0B1414</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

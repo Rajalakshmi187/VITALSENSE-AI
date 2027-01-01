@@ -1,0 +1,6 @@
+{
+  "name": "VitalSense AI",
+  "description": "Personal health monitoring companion with live vitals dashboard, risk estimate, stress tracking, and Demo Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

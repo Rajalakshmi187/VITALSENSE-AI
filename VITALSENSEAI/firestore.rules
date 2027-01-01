@@ -1,0 +1,131 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidProfile(data, userId) {
+      return data.userId == userId &&
+        data.name is string && data.name.size() >= 1 && data.name.size() <= 80 &&
+        data.age is int && data.age >= 1 && data.age <= 120 &&
+        data.gender in ['FEMALE', 'MALE', 'OTHER', 'PREFER_NOT_TO_SAY'] &&
+        data.heightCm is number && data.heightCm >= 50 && data.heightCm <= 250 &&
+        data.weightKg is number && data.weightKg >= 10 && data.weightKg <= 300 &&
+        data.activityLevel in ['SEDENTARY', 'LIGHT', 'MODERATE', 'ACTIVE'] &&
+        data.dailyStepsGoal is int && data.dailyStepsGoal >= 500 && data.dailyStepsGoal <= 100000 &&
+        data.sleepHoursGoal is number && data.sleepHoursGoal >= 3 && data.sleepHoursGoal <= 14 &&
+        (!('emergencyName' in data) || data.emergencyName == null || (data.emergencyName is string && data.emergencyName.size() <= 80)) &&
+        (!('emergencyPhone' in data) || data.emergencyPhone == null || (data.emergencyPhone is string && data.emergencyPhone.size() <= 24)) &&
+        data.createdAt is timestamp && data.createdAt <= request.time &&
+        data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidReading(data, userId) {
+      return data.userId == userId &&
+        data.localTimestampMs is int && data.localTimestampMs > 0 &&
+        // Strictly block uploading DEMO readings to the cloud
+        data.source in ['MANUAL', 'HEALTH_CONNECT'] &&
+        (!('heartRate' in data) || data.heartRate == null || (data.heartRate is int && data.heartRate >= 30 && data.heartRate <= 220)) &&
+        (!('systolic' in data) || data.systolic == null || (data.systolic is int && data.systolic >= 70 && data.systolic <= 250)) &&
+        (!('diastolic' in data) || data.diastolic == null || (data.diastolic is int && data.diastolic >= 40 && data.diastolic <= 150)) &&
+        (!('systolic' in data) || !('diastolic' in data) || data.systolic == null || data.diastolic == null || data.diastolic < data.systolic) &&
+        (!('steps' in data) || data.steps == null || (data.steps is int && data.steps >= 0 && data.steps <= 100000)) &&
+        (!('sleepHours' in data) || data.sleepHours == null || (data.sleepHours is number && data.sleepHours >= 0 && data.sleepHours <= 16)) &&
+        data.createdAt is timestamp && data.createdAt <= request.time &&
+        data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidPrediction(data, userId) {
+      return data.userId == userId &&
+        data.riskLevel in ['LOW', 'MODERATE', 'HIGH'] &&
+        data.riskScore is int && data.riskScore >= 0 && data.riskScore <= 100 &&
+        data.stressScore is int && data.stressScore >= 0 && data.stressScore <= 100 &&
+        data.factorsSummary is string && data.factorsSummary.size() <= 600 &&
+        data.createdAt is timestamp && data.createdAt <= request.time &&
+        data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId) &&
+        isValidId(userId) &&
+        incoming().keys().hasAll(['userId', 'name', 'age', 'gender', 'heightCm', 'weightKg', 'activityLevel', 'dailyStepsGoal', 'sleepHoursGoal', 'createdAt', 'updatedAt']) &&
+        incoming().keys().hasOnly(['userId', 'name', 'age', 'gender', 'heightCm', 'weightKg', 'activityLevel', 'emergencyName', 'emergencyPhone', 'dailyStepsGoal', 'sleepHoursGoal', 'createdAt', 'updatedAt']) &&
+        isValidProfile(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+        isValidId(userId) &&
+        isValidProfile(incoming(), userId) &&
+        incoming().userId == existing().userId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['name', 'age', 'gender', 'heightCm', 'weightKg', 'activityLevel', 'emergencyName', 'emergencyPhone', 'dailyStepsGoal', 'sleepHoursGoal', 'updatedAt']);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /readings/{readingId} {
+        allow get: if isOwner(userId) && isValidId(readingId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+          isValidId(readingId) &&
+          incoming().keys().hasAll(['userId', 'localTimestampMs', 'source', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly(['userId', 'localTimestampMs', 'heartRate', 'systolic', 'diastolic', 'steps', 'sleepHours', 'source', 'createdAt', 'updatedAt']) &&
+          isValidReading(incoming(), userId);
+
+        allow update: if isOwner(userId) &&
+          isValidId(readingId) &&
+          isValidReading(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['localTimestampMs', 'heartRate', 'systolic', 'diastolic', 'steps', 'sleepHours', 'source', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(readingId);
+      }
+
+      match /predictions/{predictionId} {
+        allow get: if isOwner(userId) && isValidId(predictionId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+          isValidId(predictionId) &&
+          incoming().keys().hasAll(['userId', 'riskLevel', 'riskScore', 'stressScore', 'factorsSummary', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly(['userId', 'riskLevel', 'riskScore', 'stressScore', 'factorsSummary', 'createdAt', 'updatedAt']) &&
+          isValidPrediction(incoming(), userId);
+
+        allow update: if isOwner(userId) &&
+          isValidId(predictionId) &&
+          isValidPrediction(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['riskLevel', 'riskScore', 'stressScore', 'factorsSummary', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(predictionId);
+      }
+    }
+  }
+}

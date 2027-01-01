@@ -1,0 +1,153 @@
+<resources>
+    <string name="app_name">VitalSense AI</string>
+    <string name="app_tagline">Clear vitals. Smarter wellness.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_trends">Trends</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Splash & Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_page1_title">Track Key Vitals in Real Time</string>
+    <string name="onboarding_page1_body">Monitor heart rate, blood pressure, daily steps, and sleep from one calm clinical dashboard. Start safely with built-in Demo Mode.</string>
+    <string name="onboarding_page2_title">Transparent Health Estimates</string>
+    <string name="onboarding_page2_body">See rule-based cardiovascular risk estimates, daily goal rings, and stress scores calculated directly against your personal 7-day baseline.</string>
+    <string name="onboarding_page3_title">Important Medical Disclaimer</string>
+    <string name="onboarding_page3_body">VitalSense AI is designed for wellness tracking and educational awareness only. It is not a medical device and does not provide medical diagnosis, treatment, or prescriptions.</string>
+    <string name="onboarding_disclaimer_checkbox">I understand that VitalSense AI provides estimates only and is not a substitute for professional medical advice.</string>
+
+    <!-- Welcome / Auth -->
+    <string name="welcome_title">Welcome to VitalSense AI</string>
+    <string name="welcome_subtitle">Sign in with Google for private cloud backup across devices, or continue locally as a guest.</string>
+    <string name="action_continue_guest">Continue as Guest</string>
+    <string name="action_sign_in_google">Sign in with Google</string>
+    <string name="auth_google_stage3_title">Private Cloud Sync &amp; AI</string>
+    <string name="auth_google_stage3_body">Only your profile, goals, and manual readings sync to your private Firestore account. Demo data always stays local and is never uploaded.</string>
+    <string name="privacy_local_only">Owner-isolated Firestore security · Demo data never uploaded</string>
+
+    <!-- Profile Setup -->
+    <string name="profile_setup_title">Set Up Your Profile</string>
+    <string name="profile_edit_title">Edit Profile</string>
+    <string name="profile_setup_subtitle">Used to calculate your automatic BMI and personalize your risk estimate.</string>
+    <string name="field_full_name">Full Name</string>
+    <string name="field_age">Age (years)</string>
+    <string name="field_gender">Gender</string>
+    <string name="field_height">Height (cm)</string>
+    <string name="field_weight">Weight (kg)</string>
+    <string name="field_activity">Activity Level</string>
+    <string name="field_emergency_name">Emergency Contact Name</string>
+    <string name="field_emergency_phone">Emergency Contact Phone</string>
+    <string name="action_save_profile">Save &amp; Continue</string>
+    <string name="action_update_profile">Save Changes</string>
+    <string name="bmi_label">Automatic BMI</string>
+    <string name="bmi_placeholder">Enter height &amp; weight to calculate BMI</string>
+    <string name="bmi_underweight">Underweight</string>
+    <string name="bmi_normal">Normal</string>
+    <string name="bmi_overweight">Overweight</string>
+    <string name="bmi_obese">Obese</string>
+    <string name="section_emergency_contact">Emergency Contact (SOS)</string>
+    <string name="section_emergency_hint">Pre-fills the SMS and dialler when you press SOS. Nothing is ever sent silently.</string>
+
+    <!-- Validation errors -->
+    <string name="error_name_required">Please enter your name.</string>
+    <string name="error_age_invalid">Enter an age between 1 and 120.</string>
+    <string name="error_height_invalid">Enter a height between 50 and 250 cm.</string>
+    <string name="error_weight_invalid">Enter a weight between 10 and 300 kg.</string>
+    <string name="error_phone_invalid">Enter a valid phone number (7–15 digits).</string>
+
+    <!-- Home Dashboard -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="demo_badge_label">DEMO DATA · Local only</string>
+    <string name="demo_scenario_normal">Normal</string>
+    <string name="demo_scenario_stressed">Stressed</string>
+    <string name="demo_scenario_high_risk">High Risk</string>
+    <string name="demo_live_updating">Live every 5s</string>
+    <string name="demo_paused">Paused</string>
+    <string name="no_data">No data</string>
+    <string name="vital_heart_rate">Heart Rate</string>
+    <string name="vital_blood_pressure">Blood Pressure</string>
+    <string name="vital_steps">Steps</string>
+    <string name="vital_sleep">Sleep</string>
+    <string name="unit_bpm">bpm</string>
+    <string name="unit_mmhg">mmHg</string>
+    <string name="unit_steps">steps</string>
+    <string name="unit_hrs">hrs</string>
+    <string name="risk_gauge_title">Risk Estimate</string>
+    <string name="risk_disclaimer">Rule-based estimate, not a diagnosis</string>
+    <string name="risk_low">Low</string>
+    <string name="risk_moderate">Moderate</string>
+    <string name="risk_high">High</string>
+    <string name="stress_score_label">Stress Score</string>
+    <string name="goal_rings_title">Daily Goals</string>
+    <string name="recent_readings_title">Recent Readings</string>
+    <string name="sos_button_label">SOS</string>
+    <string name="sos_dialog_title">Emergency SOS</string>
+    <string name="sos_dialog_message">VitalSense AI will open your dialler or a pre-filled SMS app. Nothing is sent automatically or silently.</string>
+    <string name="sos_action_call">Call Emergency / Contact</string>
+    <string name="sos_action_sms">Send Pre-filled SMS</string>
+    <string name="sos_action_cancel">Cancel</string>
+    <string name="high_bp_alert_title">Very High Blood Pressure Detected</string>
+    <string name="high_bp_alert_body">Your reading is above 180/120 mmHg. Rest quietly and recheck after a few minutes, and seek prompt medical help. If you notice chest pain, breathlessness, weakness, or vision change, call emergency services immediately.</string>
+    <string name="source_demo">Demo</string>
+    <string name="source_manual">Manual</string>
+    <string name="source_health_connect">Health Connect</string>
+
+    <!-- Status Labels -->
+    <string name="status_normal">Normal</string>
+    <string name="status_elevated">Elevated</string>
+    <string name="status_high">High</string>
+    <string name="status_low">Low</string>
+    <string name="status_on_track">On track</string>
+
+    <!-- Stage-aware tabs (functional previews using live Room data) -->
+    <string name="trends_title">Health Trends</string>
+    <string name="trends_subtitle">Compare your day, week, and month averages against the previous period.</string>
+    <string name="trends_stage_note">Includes period-over-period comparisons and ranked risk factor insights.</string>
+    <string name="history_title">Reading History</string>
+    <string name="history_subtitle">Filter stored readings by date and source, or edit and delete entries.</string>
+    <string name="history_stage_note">Demo readings stay strictly local and are never uploaded to the cloud.</string>
+    <string name="assistant_title">Health Assistant</string>
+    <string name="assistant_subtitle">Ask Gemini AI to explain your 7-day trends in plain language.</string>
+    <string name="assistant_disclaimer_banner">Educational wellness explanations only — never a diagnosis or medication advice. For chest pain, breathlessness, weakness, vision change, or BP over 180/120, seek emergency help.</string>
+
+    <!-- Profile & Settings tab -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="settings_demo_mode">Demo Mode</string>
+    <string name="settings_demo_mode_desc">Generates a realistic local reading every 5 seconds. Never uploaded.</string>
+    <string name="settings_regenerate_demo">Regenerate 30-Day Sample History</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_goals">Daily Goals</string>
+    <string name="settings_edit_profile">Edit Profile</string>
+    <string name="settings_disclaimer">Medical Disclaimer</string>
+    <string name="settings_roadmap">Project Roadmap</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_toggle_theme">Toggle light or dark theme</string>
+    <string name="cd_open_profile">Open profile and settings</string>
+    <string name="cd_sos_button">Open emergency SOS actions</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_pause_resume_demo">Pause or resume live demo readings</string>
+    <string name="cd_onboarding_art">VitalSense AI illustration</string>
+
+    <!-- Stage 4: Reminders, Badges, Breathing, Health Connect, Reports, Widget, Language -->
+    <string name="reminders_goals_title">Reminders, Goals &amp; Badges</string>
+    <string name="breathing_title">Guided Breathing</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_data_source">Data Source</string>
+    <string name="settings_reports">Reports &amp; Export</string>
+    <string name="action_export_pdf">Share Weekly PDF</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="widget_name">VitalSense Vitals</string>
+    <string name="widget_description">Shows latest heart rate, daily steps, and risk estimate.</string>
+    <string name="health_connect_title">Health Connect</string>
+</resources>

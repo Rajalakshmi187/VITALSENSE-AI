@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VitalSense AI</string>
+    <string name="app_tagline">தெளிவான அளவீடுகள். சிறந்த நலன்.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_trends">போக்குகள்</string>
+    <string name="nav_assistant">உதவியாளர்</string>
+    <string name="nav_history">வரலாறு</string>
+    <string name="nav_profile">சுயவிவரம்</string>
+
+    <!-- Onboarding & Auth -->
+    <string name="onboarding_skip">தவிர்</string>
+    <string name="onboarding_next">அடுத்து</string>
+    <string name="onboarding_get_started">தொடங்குக</string>
+    <string name="onboarding_page1_title">முக்கிய அளவீடுகளை உடனுக்குடன் கண்காணிக்கவும்</string>
+    <string name="onboarding_page1_body">இதயத் துடிப்பு, இரத்த அழுத்தம், தினசரி நடைகள் மற்றும் தூக்கத்தை ஒரே எளிய மருத்துவப் பலகையில் பாருங்கள். மாதிரி முறையுடன் பாதுகாப்பாகத் தொடங்கலாம்.</string>
+    <string name="onboarding_page2_title">வெளிப்படையான உடல்நல மதிப்பீடுகள்</string>
+    <string name="onboarding_page2_body">உங்கள் 7-நாள் அடிப்படைத் தரவைக் கொண்டு விதி அடிப்படையிலான ஆபத்து மதிப்பு, இலக்கு வளையங்கள் மற்றும் மன அழுத்த மதிப்பெண்ணைப் பாருங்கள்.</string>
+    <string name="onboarding_page3_title">முக்கிய மருத்துவப் பொறுப்புத்துறப்பு</string>
+    <string name="onboarding_page3_body">VitalSense AI உடல்நலக் கண்காணிப்பு மற்றும் விழிப்புணர்வுக்காக மட்டுமே வடிவமைக்கப்பட்டுள்ளது. இது மருத்துவக் கருவி அல்ல; நோய் கண்டறிதல், சிகிச்சை அல்லது மருந்துப் பரிந்துரை வழங்காது.</string>
+    <string name="onboarding_disclaimer_checkbox">VitalSense AI மதிப்பீடுகளை மட்டுமே வழங்கும் என்பதையும், இது மருத்துவர் ஆலோசனைக்கு மாற்று அல்ல என்பதையும் புரிந்துகொள்கிறேன்.</string>
+    <string name="welcome_title">VitalSense AI-க்கு வரவேற்கிறோம்</string>
+    <string name="welcome_subtitle">பாதுகாப்பான கிளவுட் காப்புப்பிரதிக்கு Google மூலம் உள்நுழையவும் அல்லது விருந்தினராகத் தொடரவும்.</string>
+    <string name="action_continue_guest">விருந்தினராகத் தொடரவும்</string>
+    <string name="action_sign_in_google">Google மூலம் உள்நுழைக</string>
+    <string name="auth_google_stage3_title">தனியார் கிளவுட் ஒத்திசைவு &amp; AI</string>
+    <string name="auth_google_stage3_body">உங்கள் சுயவிவரம், இலக்குகள் மற்றும் கைமுறை அளவீடுகள் மட்டுமே உங்கள் தனிப்பட்ட Firestore கணக்கில் ஒத்திசைக்கப்படும். மாதிரி தரவு எப்போதும் உள்ளகத்தில் மட்டுமே இருக்கும்.</string>
+    <string name="privacy_local_only">உரிமையாளர் தனிமைப்படுத்தப்பட்ட Firestore பாதுகாப்பு · மாதிரி தரவு பதிவேற்றப்படாது</string>
+
+    <!-- Profile Setup -->
+    <string name="profile_setup_title">உங்கள் சுயவிவரத்தை அமைக்கவும்</string>
+    <string name="profile_edit_title">சுயவிவரத்தைத் திருத்து</string>
+    <string name="profile_setup_subtitle">தானியங்கி BMI கணக்கீட்டிற்கும் தனிப்பயனாக்கப்பட்ட ஆபத்து மதிப்பீட்டிற்கும் பயன்படுத்தப்படும்.</string>
+    <string name="field_full_name">முழுப் பெயர்</string>
+    <string name="field_age">வயது (ஆண்டுகள்)</string>
+    <string name="field_gender">பாலினம்</string>
+    <string name="field_height">உயரம் (செ.மீ)</string>
+    <string name="field_weight">எடை (கிலோ)</string>
+    <string name="field_activity">செயல்பாட்டு நிலை</string>
+    <string name="field_emergency_name">அவசரத் தொடர்புப் பெயர்</string>
+    <string name="field_emergency_phone">அவசரத் தொடர்பு எண்</string>
+    <string name="action_save_profile">சேமித்துத் தொடரவும்</string>
+    <string name="action_update_profile">மாற்றங்களைச் சேமி</string>
+    <string name="bmi_label">தானியங்கி BMI</string>
+    <string name="bmi_placeholder">BMI கணக்கிட உயரம் &amp; எடையை உள்ளிடவும்</string>
+    <string name="bmi_underweight">குறைந்த எடை</string>
+    <string name="bmi_normal">சாதாரண எடை</string>
+    <string name="bmi_overweight">அதிக எடை</string>
+    <string name="bmi_obese">உடல் பருமன்</string>
+    <string name="section_emergency_contact">அவசரத் தொடர்பு (SOS)</string>
+    <string name="section_emergency_hint">SOS அழுத்தும்போது SMS மற்றும் டயலரை முன்னிரப்பும். எதுவும் தானாக அனுப்பப்படாது.</string>
+
+    <!-- Validation errors -->
+    <string name="error_name_required">தயவுசெய்து உங்கள் பெயரை உள்ளிடவும்.</string>
+    <string name="error_age_invalid">1 முதல் 120 வரை உள்ள வயதை உள்ளிடவும்.</string>
+    <string name="error_height_invalid">50 முதல் 250 செ.மீ வரை உயரத்தை உள்ளிடவும்.</string>
+    <string name="error_weight_invalid">10 முதல் 300 கிலோ வரை எடையை உள்ளிடவும்.</string>
+    <string name="error_phone_invalid">சரியான தொலைபேசி எண்ணை (7–15 இலக்கங்கள்) உள்ளிடவும்.</string>
+
+    <!-- Home Dashboard -->
+    <string name="greeting_morning">காலை வணக்கம்</string>
+    <string name="greeting_afternoon">மதிய வணக்கம்</string>
+    <string name="greeting_evening">மாலை வணக்கம்</string>
+    <string name="demo_badge_label">மாதிரி தரவு · உள்ளக மட்டும்</string>
+    <string name="demo_scenario_normal">சாதாரண</string>
+    <string name="demo_scenario_stressed">மன அழுத்தம்</string>
+    <string name="demo_scenario_high_risk">அதிக ஆபத்து</string>
+    <string name="demo_live_updating">5 வினாடிக்கு ஒருமுறை</string>
+    <string name="demo_paused">நிறுத்தப்பட்டது</string>
+    <string name="no_data">தரவு இல்லை</string>
+    <string name="vital_heart_rate">இதயத் துடிப்பு</string>
+    <string name="vital_blood_pressure">இரத்த அழுத்தம்</string>
+    <string name="vital_steps">நடை எண்ணிக்கை</string>
+    <string name="vital_sleep">தூக்கம்</string>
+    <string name="unit_bpm">bpm</string>
+    <string name="unit_mmhg">mmHg</string>
+    <string name="unit_steps">அடிகள்</string>
+    <string name="unit_hrs">மணி</string>
+    <string name="risk_gauge_title">ஆபத்து மதிப்பீடு</string>
+    <string name="risk_disclaimer">விதி அடிப்படையிலான மதிப்பீடு, மருத்துவக் கண்டறிதல் அல்ல</string>
+    <string name="risk_low">குறைவு</string>
+    <string name="risk_moderate">மிதமானது</string>
+    <string name="risk_high">அதிகம்</string>
+    <string name="stress_score_label">மன அழுத்த மதிப்பெண்</string>
+    <string name="goal_rings_title">தினசரி இலக்குகள்</string>
+    <string name="recent_readings_title">சமீபத்திய அளவீடுகள்</string>
+    <string name="sos_button_label">SOS</string>
+    <string name="sos_dialog_title">அவசர SOS</string>
+    <string name="sos_dialog_message">VitalSense AI உங்கள் டயலர் அல்லது முன்னிரப்பிய SMS செயலியைத் திறக்கும். எதுவும் தானாக அனுப்பப்படாது.</string>
+    <string name="sos_action_call">அவசர அழைப்பு</string>
+    <string name="sos_action_sms">முன்னிரப்பிய SMS</string>
+    <string name="sos_action_cancel">ரத்து செய்</string>
+    <string name="high_bp_alert_title">மிக அதிக இரத்த அழுத்தம் கண்டறியப்பட்டது</string>
+    <string name="high_bp_alert_body">உங்கள் அளவீடு 180/120 mmHg-க்கு மேல் உள்ளது. ஓய்வெடுத்து சில நிமிடங்கள் கழித்து மீண்டும் சரிபார்க்கவும். நெஞ்சு வலி, மூச்சுத் திணறல், பலவீனம் அல்லது பார்வை மாற்றம் இருந்தால் உடனடியாக அவசர சேவையை அழைக்கவும்.</string>
+    <string name="source_demo">மாதிரி</string>
+    <string name="source_manual">கைமுறை</string>
+    <string name="source_health_connect">ஹெல்த் கனெக்ட்</string>
+
+    <!-- Status Labels -->
+    <string name="status_normal">சாதாரண</string>
+    <string name="status_elevated">உயர்ந்தது</string>
+    <string name="status_high">அதிகம்</string>
+    <string name="status_low">குறைவு</string>
+    <string name="status_on_track">சரியான பாதையில்</string>
+
+    <!-- Tabs & Features -->
+    <string name="trends_title">உடல்நலப் போக்குகள்</string>
+    <string name="trends_subtitle">நாள், வாரம் மற்றும் மாத சராசரிகளை முந்தைய காலத்துடன் ஒப்பிடுக.</string>
+    <string name="trends_stage_note">கால ஒப்பீட்டு விளக்கப்படங்கள் மற்றும் வரிசைப்படுத்தப்பட்ட ஆபத்து காரணிகள் அடங்கும்.</string>
+    <string name="history_title">அளவீட்டு வரலாறு</string>
+    <string name="history_subtitle">தேதி மற்றும் மூலத்தின்படி வடிகட்டவும், திருத்தவும் அல்லது நீக்கவும்.</string>
+    <string name="history_stage_note">மாதிரி அளவீடுகள் உள்ளகத்தில் மட்டுமே சேமிக்கப்படும்; பதிவேற்றப்படாது.</string>
+    <string name="assistant_title">உடல்நல உதவியாளர்</string>
+    <string name="assistant_subtitle">கடந்த 7 நாட்களின் போக்குகளை எளிமையாகப் புரிந்துகொள்ள Gemini AI-ஐக் கேளுங்கள்.</string>
+    <string name="assistant_disclaimer_banner">விழிப்புணர்வு விளக்கங்கள் மட்டுமே — நோய் கண்டறிதல் அல்லது மருந்து மாற்ற ஆலோசனை அல்ல.</string>
+    <string name="profile_title">சுயவிவரம் &amp; அமைப்புகள்</string>
+    <string name="settings_demo_mode">மாதிரி முறை (Demo Mode)</string>
+    <string name="settings_demo_mode_desc">5 வினாடிகளுக்கு ஒருமுறை உள்ளக மாதிரி தரவை உருவாக்கும். பதிவேற்றப்படாது.</string>
+    <string name="settings_regenerate_demo">30 நாள் மாதிரி வரலாற்றை மீண்டும் உருவாக்கு</string>
+    <string name="settings_theme">தோற்றம்</string>
+    <string name="theme_system">கணினி</string>
+    <string name="theme_light">ஒளி</string>
+    <string name="theme_dark">இருள்</string>
+    <string name="settings_goals">தினசரி இலக்குகள்</string>
+    <string name="settings_edit_profile">சுயவிவரத்தைத் திருத்து</string>
+    <string name="settings_disclaimer">மருத்துவப் பொறுப்புத்துறப்பு</string>
+    <string name="settings_roadmap">திட்ட வளர்ச்சிப் பாதை</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_toggle_theme">ஒளி அல்லது இருள் தீமை மாற்றவும்</string>
+    <string name="cd_open_profile">சுயவிவரம் மற்றும் அமைப்புகளைத் திறக்கவும்</string>
+    <string name="cd_sos_button">அவசர SOS செயல்களைத் திறக்கவும்</string>
+    <string name="cd_back">பின்செல்க</string>
+    <string name="cd_pause_resume_demo">நேரடி மாதிரி அளவீடுகளை நிறுத்தவும் அல்லது தொடரவும்</string>
+    <string name="cd_onboarding_art">VitalSense AI விளக்கப்படம்</string>
+    <string name="reminders_goals_title">நினைவூட்டல்கள், இலக்குகள் &amp; பேட்ஜ்கள்</string>
+    <string name="breathing_title">வழிகாட்டப்பட்ட சுவாசப் பயிற்சி</string>
+    <string name="settings_language">மொழி (Language)</string>
+    <string name="settings_data_source">தரவு மூலம்</string>
+    <string name="settings_reports">அறிக்கைகள் &amp; ஏற்றுமதி</string>
+    <string name="action_export_pdf">வாராந்திர PDF பகிர்</string>
+    <string name="action_export_csv">CSV ஏற்றுமதி</string>
+    <string name="widget_name">VitalSense அளவீடுகள்</string>
+    <string name="widget_description">சமீபத்திய இதயத் துடிப்பு, நடைகள் மற்றும் ஆபத்து மதிப்பைக் காட்டும்.</string>
+    <string name="health_connect_title">ஹெல்த் கனெக்ட்</string>
+</resources>
